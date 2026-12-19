@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#0B1F33"/>
+  <!-- Architectural Ark / Vessel Prow -->
+  <path d="M14 35C18.5 42.5 24.8 46 32 46C39.2 46 45.5 42.5 50 35H14Z" stroke="#F7F9FB" stroke-width="2.6" stroke-linejoin="round"/>
+  <!-- Rising Salish Arc / Sail -->
+  <path d="M21 31C23.5 21.5 28.5 16.5 32 14C35.5 16.5 40.5 21.5 43 31" stroke="#C68642" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="32" y1="15" x2="32" y2="35" stroke="#F7F9FB" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- Subtle Salish Sea Wave -->
+  <path d="M13 51C19 48.5 25.5 48.5 32 51C38.5 53.5 45 53.5 51 51" stroke="#5FA8A8" stroke-width="2.2" stroke-linecap="round"/>
+</svg>
