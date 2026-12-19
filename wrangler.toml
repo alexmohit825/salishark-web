@@ -1,0 +1,17 @@
+name = "salishark"
+main = "src/index.js"
+compatibility_date = "2026-01-01"
+workers_dev = true
+
+routes = [
+  { pattern = "salishark.com", custom_domain = true },
+  { pattern = "www.salishark.com", custom_domain = true },
+  { pattern = "salisharc.com", custom_domain = true },
+  { pattern = "www.salisharc.com", custom_domain = true }
+]
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+run_worker_first = true
+html_handling = "drop-trailing-slash"

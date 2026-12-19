@@ -1,6 +1,6 @@
 # Salish Ark LLC — Corporate Studio Website
 
-Official corporate website for **Salish Ark LLC** (`https://salishark.com`), deployed on Cloudflare Pages.
+Official corporate website for **Salish Ark LLC** (`https://salishark.com`), deployed on Cloudflare Workers Static Assets with automatic `301` redirects from `www.salishark.com`, `salisharc.com`, and `www.salisharc.com`.
 
 ## Pages
 - `/` — Studio overview, 3-pillar application portfolio, engineering principles, and contact
@@ -10,5 +10,5 @@ Official corporate website for **Salish Ark LLC** (`https://salishark.com`), dep
 
 ## Deploy
 ```powershell
-npx wrangler pages deploy public --project-name salishark
+npx wrangler deploy
 ```
