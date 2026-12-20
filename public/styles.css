@@ -206,12 +206,12 @@ a:focus-visible, button:focus-visible {
 
 .hero h1 {
   font-family: var(--font-serif);
-  font-size: clamp(2.5rem, 5.2vw, 4.1rem);
+  font-size: clamp(2.4rem, 4.8vw, 3.85rem);
   font-weight: 500;
   line-height: 1.08;
   letter-spacing: -0.025em;
   color: var(--navy);
-  max-width: 780px;
+  max-width: 590px;
   margin: 22px 0 20px;
 }
 
@@ -221,9 +221,9 @@ a:focus-visible, button:focus-visible {
 }
 
 .hero-lead {
-  font-size: clamp(1.02rem, 1.5vw, 1.18rem);
+  font-size: clamp(1rem, 1.4vw, 1.12rem);
   color: var(--slate);
-  max-width: 650px;
+  max-width: 515px;
   margin: 0 0 34px;
   line-height: 1.7;
 }
