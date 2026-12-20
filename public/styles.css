@@ -601,6 +601,44 @@ a:focus-visible, button:focus-visible {
   line-height: 1.65;
 }
 
+/* Salish Sea Map Showcase */
+.map-section {
+  padding: 76px 0;
+  background: var(--bg);
+}
+
+.map-frame {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 16px;
+  box-shadow: var(--shadow-md);
+}
+
+.map-embed {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+}
+
+.map-caption {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 8px 4px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.map-coords {
+  font-weight: 600;
+  color: var(--slate);
+  letter-spacing: 0.03em;
+}
+
 /* About & Contact */
 .studio-panel {
   display: grid;
